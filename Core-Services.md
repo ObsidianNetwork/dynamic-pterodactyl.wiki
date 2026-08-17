@@ -1,5 +1,25 @@
 # Core Services
 
+> **Preserved Qoder snapshot.** This deep-dive page is retained so the earlier Wiki work and its source trail are not lost. For the reconciled implementation, [[Architecture Overview|Architecture-Overview]] is canonical; references below to retired controllers, listeners, services, or API shapes are historical.
+
+## Current Service Map
+
+- `PterodactylInventoryService` owns strict, paginated application-API reads.
+- `ResourceCalculationService` combines live inventory, local commitments, and
+  `NodeCapacityPolicy` records into capacity snapshots.
+- `ResourceQuoteService` produces customer-safe, complete-vector quotes.
+- `ProductResourceConfigurationService` resolves native Paymenter config
+  options; it replaces the retired `SliderConfigReaderService` role.
+- `ReservationService` owns cart and paid-service commitments.
+- `UpgradeReservationService` owns quote, payment, provisioning, expiry, and
+  reconciliation state for service upgrades.
+- `AllocationSelectionService`, `NodeSelectionService`, `AlertService`,
+  `SchedulerHealthService`, and the audit/configuration services provide the
+  supporting policies and operator visibility.
+
+[Current service guide](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/0d0b6169aaef5f44f311f82bae05bbf4060e63c3/02-SERVICES.md)
+
+
 <cite>
 **Referenced Files in This Document**
 - [DynamicPterodactyl.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DynamicPterodactyl.php)

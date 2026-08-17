@@ -1,5 +1,31 @@
 # Deployment
 
+> **Preserved Qoder snapshot.** This deep-dive page is retained so the earlier Wiki work and its source trail are not lost. For the reconciled implementation, [[Architecture Overview|Architecture-Overview]] is canonical; references below to retired controllers, listeners, services, or API shapes are historical.
+
+## Current Deployment Gate
+
+Deploy the extension only with the reviewed Paymenter companion commit recorded
+by the cross-repository workflow. Before enabling dynamic stock:
+
+1. Back up Paymenter and run both repositories' migrations.
+2. Configure a canonical HTTPS panel URL and an application API key with read
+   access to locations, nodes, servers, and allocations.
+3. Create a `NodeCapacityPolicy` for every eligible node. CPU is local policy;
+   stock Pterodactyl does not provide a `cpu_threads` node field.
+4. Confirm exclusive provisioning control for every eligible node. Out-of-band
+   server moves, resizes, creates, or allocation assignments invalidate the
+   reservation guarantee.
+5. Run the setup wizard, the cross-repository PHPUnit workflow, scheduler
+   heartbeat checks, and a read-only live inventory smoke test.
+6. Resume deployment synchronization only after the exact commits are reviewed
+   and approved.
+
+The API key migration encrypts the stored credential. Customer errors remain
+generic; detailed upstream failures belong only in protected logs.
+
+[Current implementation checklist](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/0d0b6169aaef5f44f311f82bae05bbf4060e63c3/09-IMPLEMENTATION.md)
+
+
 <cite>
 **Referenced Files in This Document**
 - [DynamicPterodactyl.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DynamicPterodactyl.php)

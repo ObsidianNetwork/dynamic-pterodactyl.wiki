@@ -1,5 +1,20 @@
 # Configuration
 
+> **Preserved Qoder snapshot.** This deep-dive page is retained so the earlier Wiki work and its source trail are not lost. For the reconciled implementation, [[Architecture Overview|Architecture-Overview]] is canonical; references below to retired controllers, listeners, services, or API shapes are historical.
+
+## Current Configuration Contract
+
+The extension settings contain the canonical Pterodactyl URL, encrypted
+application API key, exclusive-provisioning confirmation, quote rate-limit
+controls, and alert/scheduler settings. Product resource definitions live in
+native Paymenter config options. Physical CPU capacity and overcommit behavior
+live in per-node `NodeCapacityPolicy` records rather than in panel payloads or
+global slider defaults.
+
+Never place the API key in a URL, log message, rate-limit key, or customer
+response.
+
+
 <cite>
 **Referenced Files in This Document**
 - [DynamicPterodactyl.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DynamicPterodactyl.php)

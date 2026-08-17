@@ -1,5 +1,23 @@
 # Event System
 
+> **Preserved Qoder snapshot.** This deep-dive page is retained so the earlier Wiki work and its source trail are not lost. For the reconciled implementation, [[Architecture Overview|Architecture-Overview]] is canonical; references below to retired controllers, listeners, services, or API shapes are historical.
+
+## Current Event Contract
+
+The extension registers `CartItemCreatedListener` for cart create/update events
+and `CartItemDeletedListener` for removal. They adapt Paymenter's transactional
+cart operations to `ReservationService`; capacity failure is allowed to bubble
+so the cart mutation rolls back.
+
+Paid service and service-upgrade transitions are owned by the matching Paymenter
+companion lifecycle. The reconciled extension does not register
+`InvoicePaidListener` or `ServiceCreatedListener`. Scheduled reservation
+cleanup, reconciliation, capacity alerts, and scheduler-lag checks are
+registered from `DynamicPterodactyl::boot()`.
+
+[Current event guide](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/0d0b6169aaef5f44f311f82bae05bbf4060e63c3/04-EVENTS.md)
+
+
 <cite>
 **Referenced Files in This Document**
 - [DynamicPterodactyl.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DynamicPterodactyl.php)

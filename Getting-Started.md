@@ -1,5 +1,21 @@
 # Getting Started
 
+> **Preserved Qoder snapshot.** This deep-dive page is retained so the earlier Wiki work and its source trail are not lost. For the reconciled implementation, [[Architecture Overview|Architecture-Overview]] is canonical; references below to retired controllers, listeners, services, or API shapes are historical.
+
+## Current Setup Path
+
+Install the DynamicPterodactyl extension and its matching Paymenter companion as
+one reviewed release. Run migrations before booting the extension, configure the
+panel URL and application key, define per-node capacity policies, confirm
+exclusive provisioning control, and use the setup wizard to create native
+Paymenter dynamic-slider options. Do not deploy either side independently.
+
+Use the product resource-quote endpoint for checkout previews; reservations are
+created by Paymenter cart events, not by a public reservation API.
+
+[[Architecture Overview|Architecture-Overview]]
+
+
 <cite>
 **Referenced Files in This Document**
 - [DynamicPterodactyl.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DynamicPterodactyl.php)

@@ -1,44 +1,64 @@
-# DynamicPterodactyl — Dynamic Resource Sliders
+# DynamicPterodactyl
 
-**DynamicPterodactyl** is a companion extension for the [Paymenter](https://paymenter.org/) billing system's Pterodactyl integration. It lets customers select exact **RAM, CPU, and Disk** amounts with sliders during checkout for Pterodactyl game servers, backed by real-time capacity tracking, automatic node selection, and a resource reservation system.
+DynamicPterodactyl is a companion extension for Paymenter's built-in
+Pterodactyl integration. It adds live RAM, CPU, disk, and allocation quotes;
+short-lived checkout and upgrade commitments; deterministic node placement;
+capacity alerts; and operator diagnostics without replacing Paymenter's
+provisioning authority.
 
-## Key Features
+## Current Architecture
 
-- **Dynamic resource sliders** with real-time availability from the Pterodactyl API (no caching)
-- **15-minute TTL resource reservations** with pessimistic locking and idempotency
-- **Three pricing models**: Linear, Tiered, and Base + Addon (pricing authority stays in Paymenter core)
-- **Filament admin panel**: dashboard, reservation management, alert configuration, node monitoring, setup wizard, and audit logs
-- **Graceful degradation**: extension failure never breaks the underlying product checkout
+The reconciled implementation is documented in
+[[Architecture Overview|Architecture-Overview]]. It combines the preserved live
+resource-calculation work with the Paymenter 1.5.6 reservation, upgrade, and
+lifecycle remediation.
+
+Key contracts:
+
+- `PterodactylInventoryService` owns strict paginated reads of locations, nodes,
+  servers, and allocations.
+- `ResourceCalculationService` combines live inventory with local commitments
+  and per-node `NodeCapacityPolicy` records.
+- CPU capacity is configured locally; stock Pterodactyl does not expose a
+  `cpu_threads` node field.
+- Customer quotes expose aggregate capacity only. Node identities remain admin
+  diagnostics.
+- Cart events create and cancel commitments. Paid service and upgrade state is
+  owned by the matching Paymenter lifecycle, not invoice or service-created
+  listeners in this extension.
+- Dynamic stock requires exclusive provisioning control for every eligible
+  node, an encrypted application API key, scheduler health monitoring, and an
+  exact reviewed extension/Paymenter commit pair.
 
 ## Documentation Map
 
-### Getting Started
-- [[Getting Started]] — installation, extension bootstrap, and first-run setup
-- [[Configuration]] — extension config, slider options, and alert thresholds
-- [[Deployment]] — production deployment and operational guidance
+### Start and operate
 
-### Architecture
-- [[Architecture Overview]] — high-level design and component relationships
-- [[Companion Extension Pattern|Architecture-Overview-Companion-Extension-Pattern]] — how the extension reuses Paymenter's Pterodactyl provisioning
-- [[Real-Time Integration Strategy|Architecture-Overview-Real-Time-Integration-Strategy]] — no-cache contract with the Pterodactyl API
-- [[Data Consistency Model|Architecture-Overview-Data-Consistency-Model]] — locking, idempotency, and consistency guarantees
-- [[Event-Driven Architecture|Architecture-Overview-Event-Driven-Architecture]] — Paymenter lifecycle events wired into reservations
-- [[Service Layer Design|Architecture-Overview-Service-Layer-Design]] — how controllers delegate to domain services
+- [[Getting Started]]
+- [[Configuration]]
+- [[Deployment]]
+- [[Testing]]
+- [[Troubleshooting]]
 
-### Core Services
-- [[Core Services]] — overview of the business-logic service layer
-- Includes `ReservationService`, `NodeSelectionService`, `ResourceCalculationService`, `AlertService`, `SliderConfigReaderService`, and `ConfigOptionSetupService`
+### Understand the system
 
-### API Reference
-- [[API Reference]] — REST endpoints, middleware, and throttling
-- Public: availability, pricing, and reservation endpoints
-- Admin: reservation management and capacity monitoring
+- [[Architecture Overview|Architecture-Overview]]
+- [[Companion Extension Pattern|Architecture-Overview-Companion-Extension-Pattern]]
+- [[Data Consistency Model|Architecture-Overview-Data-Consistency-Model]]
+- [[Service Layer Design|Architecture-Overview-Service-Layer-Design]]
+- [[Event-Driven Architecture|Architecture-Overview-Event-Driven-Architecture]]
+- [[Core Services|Core-Services]]
 
-### Database
-- [[Database Schema]] — tables, indexes, and Eloquent model relationships
-- [[Event System]] — events, listeners, and cart/invoice/service adapters
+### Reference
 
-### Operations
-- [[Admin Interface]] — Filament dashboard, resources, and standalone pages
-- [[Testing]] — isolated PHPUnit harness booting a real Paymenter app
-- [[Troubleshooting]] — common issues and diagnostics
+- [[API Reference|API-Reference]]
+- [[Database Schema|Database-Schema]]
+- [[Admin Interface|Admin-Interface]]
+- [[Event System|Event-System]]
+
+## Preserved Qoder Pages
+
+All 42 pages from the earlier Qoder Wiki migration remain in this Wiki, along
+with their hierarchy and source trail. Deep-dive pages that describe retired
+controllers, listeners, services, or endpoint shapes are visibly marked as a
+preserved snapshot and point back to the canonical reconciled architecture.
