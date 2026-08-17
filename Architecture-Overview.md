@@ -2,18 +2,18 @@
 
 <cite>
 **Referenced Files in This Document**
-- [DynamicPterodactyl.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/DynamicPterodactyl.php)
-- [DECISIONS.md](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/DECISIONS.md)
-- [AGENTS.md](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/AGENTS.md)
-- [routes/api.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/routes/api.php)
-- [Services/ReservationService.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php)
-- [Services/ResourceCalculationService.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php)
-- [Services/NodeSelectionService.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/NodeSelectionService.php)
-- [Listeners/CartItemCreatedListener.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Listeners/CartItemCreatedListener.php)
-- [Listeners/InvoicePaidListener.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Listeners/InvoicePaidListener.php)
-- [Http/Controllers/Api/AvailabilityController.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/AvailabilityController.php)
-- [Models/ResourceReservation.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Models/ResourceReservation.php)
-- [Policies/ResourceReservationPolicy.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Policies/ResourceReservationPolicy.php)
+- [DynamicPterodactyl.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DynamicPterodactyl.php)
+- [DECISIONS.md](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DECISIONS.md)
+- [AGENTS.md](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/AGENTS.md)
+- [routes/api.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/routes/api.php)
+- [Services/ReservationService.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php)
+- [Services/ResourceCalculationService.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php)
+- [Services/NodeSelectionService.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/NodeSelectionService.php)
+- [Listeners/CartItemCreatedListener.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Listeners/CartItemCreatedListener.php)
+- [Listeners/InvoicePaidListener.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Listeners/InvoicePaidListener.php)
+- [Http/Controllers/Api/AvailabilityController.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/AvailabilityController.php)
+- [Models/ResourceReservation.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Models/ResourceReservation.php)
+- [Policies/ResourceReservationPolicy.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Policies/ResourceReservationPolicy.php)
 </cite>
 
 ## Table of Contents
@@ -37,10 +37,10 @@ This document describes the architecture of the Dynamic Pterodactyl extension as
 - Strict reservation lifecycle states
 
 **Section sources**
-- [DynamicPterodactyl.php:25-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/DynamicPterodactyl.php#L25-L40)
-- [DECISIONS.md:9-24](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/DECISIONS.md#L9-L24)
-- [DECISIONS.md:28-44](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/DECISIONS.md#L28-L44)
-- [DECISIONS.md:48-63](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/DECISIONS.md#L48-L63)
+- [DynamicPterodactyl.php:25-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DynamicPterodactyl.php#L25-L40)
+- [DECISIONS.md:9-24](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DECISIONS.md#L9-L24)
+- [DECISIONS.md:28-44](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DECISIONS.md#L28-L44)
+- [DECISIONS.md:48-63](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DECISIONS.md#L48-L63)
 
 ## Project Structure
 The extension is organized by responsibility:
@@ -101,21 +101,21 @@ ResCalcSvc --> Model
 ```
 
 **Diagram sources**
-- [DynamicPterodactyl.php:96-127](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/DynamicPterodactyl.php#L96-L127)
-- [routes/api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/routes/api.php#L17-L40)
-- [Http/Controllers/Api/AvailabilityController.php:22-69](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/AvailabilityController.php#L22-L69)
-- [Services/ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L43-L141)
-- [Services/ResourceCalculationService.php:26-67](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L26-L67)
-- [Services/NodeSelectionService.php:22-86](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/NodeSelectionService.php#L22-L86)
-- [Listeners/CartItemCreatedListener.php:13-87](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Listeners/CartItemCreatedListener.php#L13-L87)
-- [Listeners/InvoicePaidListener.php:14-133](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Listeners/InvoicePaidListener.php#L14-L133)
-- [Models/ResourceReservation.php:10-65](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Models/ResourceReservation.php#L10-L65)
-- [Policies/ResourceReservationPolicy.php:14-68](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Policies/ResourceReservationPolicy.php#L14-L68)
+- [DynamicPterodactyl.php:96-127](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DynamicPterodactyl.php#L96-L127)
+- [routes/api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/routes/api.php#L17-L40)
+- [Http/Controllers/Api/AvailabilityController.php:22-69](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/AvailabilityController.php#L22-L69)
+- [Services/ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L43-L141)
+- [Services/ResourceCalculationService.php:26-67](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L26-L67)
+- [Services/NodeSelectionService.php:22-86](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/NodeSelectionService.php#L22-L86)
+- [Listeners/CartItemCreatedListener.php:13-87](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Listeners/CartItemCreatedListener.php#L13-L87)
+- [Listeners/InvoicePaidListener.php:14-133](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Listeners/InvoicePaidListener.php#L14-L133)
+- [Models/ResourceReservation.php:10-65](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Models/ResourceReservation.php#L10-L65)
+- [Policies/ResourceReservationPolicy.php:14-68](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Policies/ResourceReservationPolicy.php#L14-L68)
 
 **Section sources**
-- [DynamicPterodactyl.php:96-127](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/DynamicPterodactyl.php#L96-L127)
-- [routes/api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/routes/api.php#L17-L40)
-- [AGENTS.md:11-25](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/AGENTS.md#L11-L25)
+- [DynamicPterodactyl.php:96-127](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DynamicPterodactyl.php#L96-L127)
+- [routes/api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/routes/api.php#L17-L40)
+- [AGENTS.md:11-25](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/AGENTS.md#L11-L25)
 
 ## Core Components
 - Extension bootstrap: loads routes, policy, observers, event listeners, and schedules
@@ -133,14 +133,14 @@ Key responsibilities are isolated so each component has a single reason to chang
 - Listeners adapt external events to internal actions
 
 **Section sources**
-- [DynamicPterodactyl.php:96-145](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/DynamicPterodactyl.php#L96-L145)
-- [Services/ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L43-L141)
-- [Services/ResourceCalculationService.php:26-67](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L26-L67)
-- [Services/NodeSelectionService.php:22-86](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/NodeSelectionService.php#L22-L86)
-- [Listeners/CartItemCreatedListener.php:13-87](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Listeners/CartItemCreatedListener.php#L13-L87)
-- [Listeners/InvoicePaidListener.php:14-133](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Listeners/InvoicePaidListener.php#L14-L133)
-- [Models/ResourceReservation.php:10-65](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Models/ResourceReservation.php#L10-L65)
-- [Policies/ResourceReservationPolicy.php:14-68](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Policies/ResourceReservationPolicy.php#L14-L68)
+- [DynamicPterodactyl.php:96-145](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DynamicPterodactyl.php#L96-L145)
+- [Services/ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L43-L141)
+- [Services/ResourceCalculationService.php:26-67](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L26-L67)
+- [Services/NodeSelectionService.php:22-86](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/NodeSelectionService.php#L22-L86)
+- [Listeners/CartItemCreatedListener.php:13-87](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Listeners/CartItemCreatedListener.php#L13-L87)
+- [Listeners/InvoicePaidListener.php:14-133](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Listeners/InvoicePaidListener.php#L14-L133)
+- [Models/ResourceReservation.php:10-65](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Models/ResourceReservation.php#L10-L65)
+- [Policies/ResourceReservationPolicy.php:14-68](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Policies/ResourceReservationPolicy.php#L14-L68)
 
 ## Architecture Overview
 The extension follows an event-driven, service-oriented architecture layered over Paymenter core and the Pterodactyl panel API.
@@ -181,11 +181,11 @@ Boot --> Services
 ```
 
 **Diagram sources**
-- [DynamicPterodactyl.php:96-145](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/DynamicPterodactyl.php#L96-L145)
-- [routes/api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/routes/api.php#L17-L40)
-- [Services/ResourceCalculationService.php:226-384](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L226-L384)
-- [Listeners/CartItemCreatedListener.php:13-87](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Listeners/CartItemCreatedListener.php#L13-L87)
-- [Listeners/InvoicePaidListener.php:14-133](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Listeners/InvoicePaidListener.php#L14-L133)
+- [DynamicPterodactyl.php:96-145](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DynamicPterodactyl.php#L96-L145)
+- [routes/api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/routes/api.php#L17-L40)
+- [Services/ResourceCalculationService.php:226-384](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L226-L384)
+- [Listeners/CartItemCreatedListener.php:13-87](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Listeners/CartItemCreatedListener.php#L13-L87)
+- [Listeners/InvoicePaidListener.php:14-133](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Listeners/InvoicePaidListener.php#L14-L133)
 
 ### Key Architectural Decisions
 - Companion extension pattern: enhances the built-in Pterodactyl extension rather than replacing it, avoiding duplication of server provisioning logic and enabling graceful degradation if this extension fails.
@@ -195,10 +195,10 @@ Boot --> Services
 - Customer-facing endpoints expose aggregate capacity only; raw node-level data is admin-only.
 
 **Section sources**
-- [DECISIONS.md:9-24](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/DECISIONS.md#L9-L24)
-- [DECISIONS.md:28-44](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/DECISIONS.md#L28-L44)
-- [DECISIONS.md:48-63](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/DECISIONS.md#L48-L63)
-- [DECISIONS.md:233-239](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/DECISIONS.md#L233-L239)
+- [DECISIONS.md:9-24](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DECISIONS.md#L9-L24)
+- [DECISIONS.md:28-44](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DECISIONS.md#L28-L44)
+- [DECISIONS.md:48-63](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DECISIONS.md#L48-L63)
+- [DECISIONS.md:233-239](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DECISIONS.md#L233-L239)
 
 ## Detailed Component Analysis
 
@@ -226,11 +226,11 @@ Ext->>Sched : schedule(alerts every five minutes)
 ```
 
 **Diagram sources**
-- [DynamicPterodactyl.php:96-127](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/DynamicPterodactyl.php#L96-L127)
-- [DynamicPterodactyl.php:132-145](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/DynamicPterodactyl.php#L132-L145)
+- [DynamicPterodactyl.php:96-127](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DynamicPterodactyl.php#L96-L127)
+- [DynamicPterodactyl.php:132-145](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DynamicPterodactyl.php#L132-L145)
 
 **Section sources**
-- [DynamicPterodactyl.php:96-145](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/DynamicPterodactyl.php#L96-L145)
+- [DynamicPterodactyl.php:96-145](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DynamicPterodactyl.php#L96-L145)
 
 ### Reservation Service: State Machine and Locking
 Responsibilities:
@@ -257,7 +257,7 @@ Present --> End(["Done"])
 ```
 
 **Diagram sources**
-- [Services/ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L43-L141)
+- [Services/ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L43-L141)
 
 ```mermaid
 stateDiagram-v2
@@ -271,17 +271,17 @@ Cancelled --> [*]
 ```
 
 **Diagram sources**
-- [Services/ReservationService.php:166-199](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L166-L199)
-- [Services/ReservationService.php:208-241](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L208-L241)
-- [Services/ReservationService.php:387-405](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L387-L405)
-- [DECISIONS.md:233-235](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/DECISIONS.md#L233-L235)
+- [Services/ReservationService.php:166-199](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L166-L199)
+- [Services/ReservationService.php:208-241](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L208-L241)
+- [Services/ReservationService.php:387-405](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L387-L405)
+- [DECISIONS.md:233-235](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DECISIONS.md#L233-L235)
 
 **Section sources**
-- [Services/ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L43-L141)
-- [Services/ReservationService.php:166-241](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L166-L241)
-- [Services/ReservationService.php:387-405](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L387-L405)
-- [DECISIONS.md:48-63](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/DECISIONS.md#L48-L63)
-- [DECISIONS.md:233-235](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/DECISIONS.md#L233-L235)
+- [Services/ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L43-L141)
+- [Services/ReservationService.php:166-241](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L166-L241)
+- [Services/ReservationService.php:387-405](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L387-L405)
+- [DECISIONS.md:48-63](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DECISIONS.md#L48-L63)
+- [DECISIONS.md:233-235](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DECISIONS.md#L233-L235)
 
 ### Resource Calculation Service: Real-Time Availability
 Responsibilities:
@@ -302,14 +302,14 @@ ResCalc-->>Ctrl : {max_available, totals, allocated, nodes[]}
 ```
 
 **Diagram sources**
-- [Http/Controllers/Api/AvailabilityController.php:22-52](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/AvailabilityController.php#L22-L52)
-- [Services/ResourceCalculationService.php:26-67](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L26-L67)
-- [Services/ResourceCalculationService.php:226-289](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L226-L289)
+- [Http/Controllers/Api/AvailabilityController.php:22-52](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/AvailabilityController.php#L22-L52)
+- [Services/ResourceCalculationService.php:26-67](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L26-L67)
+- [Services/ResourceCalculationService.php:226-289](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L226-L289)
 
 **Section sources**
-- [Services/ResourceCalculationService.php:26-67](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L26-L67)
-- [Services/ResourceCalculationService.php:226-384](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L226-L384)
-- [Services/ResourceCalculationService.php:452-498](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L452-L498)
+- [Services/ResourceCalculationService.php:26-67](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L26-L67)
+- [Services/ResourceCalculationService.php:226-384](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L226-L384)
+- [Services/ResourceCalculationService.php:452-498](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L452-L498)
 
 ### Node Selection Service: Best-Fit Scoring
 Responsibilities:
@@ -336,10 +336,10 @@ K --> L["Return top node"]
 ```
 
 **Diagram sources**
-- [Services/NodeSelectionService.php:22-86](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/NodeSelectionService.php#L22-L86)
+- [Services/NodeSelectionService.php:22-86](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/NodeSelectionService.php#L22-L86)
 
 **Section sources**
-- [Services/NodeSelectionService.php:22-86](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/NodeSelectionService.php#L22-L86)
+- [Services/NodeSelectionService.php:22-86](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/NodeSelectionService.php#L22-L86)
 
 ### Event-Driven Checkout Flow
 The extension integrates with Paymenter core through events:
@@ -370,14 +370,14 @@ end
 ```
 
 **Diagram sources**
-- [Listeners/CartItemCreatedListener.php:13-87](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Listeners/CartItemCreatedListener.php#L13-L87)
-- [Listeners/InvoicePaidListener.php:14-133](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Listeners/InvoicePaidListener.php#L14-L133)
-- [Services/ReservationService.php:166-199](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L166-L199)
-- [Services/ResourceCalculationService.php:200-214](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L200-L214)
+- [Listeners/CartItemCreatedListener.php:13-87](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Listeners/CartItemCreatedListener.php#L13-L87)
+- [Listeners/InvoicePaidListener.php:14-133](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Listeners/InvoicePaidListener.php#L14-L133)
+- [Services/ReservationService.php:166-199](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L166-L199)
+- [Services/ResourceCalculationService.php:200-214](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L200-L214)
 
 **Section sources**
-- [Listeners/CartItemCreatedListener.php:13-87](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Listeners/CartItemCreatedListener.php#L13-L87)
-- [Listeners/InvoicePaidListener.php:14-133](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Listeners/InvoicePaidListener.php#L14-L133)
+- [Listeners/CartItemCreatedListener.php:13-87](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Listeners/CartItemCreatedListener.php#L13-L87)
+- [Listeners/InvoicePaidListener.php:14-133](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Listeners/InvoicePaidListener.php#L14-L133)
 
 ### API Layer and Authorization
 - Customer endpoints: availability and pricing, throttled to protect Pterodactyl API budget; return aggregate capacity only
@@ -389,9 +389,9 @@ Authorization:
 - Controllers rely on policies when passing actor context
 
 **Section sources**
-- [routes/api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/routes/api.php#L17-L40)
-- [Http/Controllers/Api/AvailabilityController.php:22-69](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/AvailabilityController.php#L22-L69)
-- [Policies/ResourceReservationPolicy.php:14-68](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Policies/ResourceReservationPolicy.php#L14-L68)
+- [routes/api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/routes/api.php#L17-L40)
+- [Http/Controllers/Api/AvailabilityController.php:22-69](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/AvailabilityController.php#L22-L69)
+- [Policies/ResourceReservationPolicy.php:14-68](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Policies/ResourceReservationPolicy.php#L14-L68)
 
 ### Data Models and Persistence
 - ResourceReservation model defines fillable fields, casts, relationships, and scopes for pending/expired
@@ -399,7 +399,7 @@ Authorization:
 - Policies bind to the model for authorization
 
 **Section sources**
-- [Models/ResourceReservation.php:10-65](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Models/ResourceReservation.php#L10-L65)
+- [Models/ResourceReservation.php:10-65](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Models/ResourceReservation.php#L10-L65)
 
 ## Dependency Analysis
 The extension exhibits clear separation of concerns:
@@ -431,19 +431,19 @@ RCS --> RM
 ```
 
 **Diagram sources**
-- [DynamicPterodactyl.php:96-145](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/DynamicPterodactyl.php#L96-L145)
-- [routes/api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/routes/api.php#L17-L40)
-- [Http/Controllers/Api/AvailabilityController.php:22-69](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/AvailabilityController.php#L22-L69)
-- [Services/ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L43-L141)
-- [Services/ResourceCalculationService.php:26-67](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L26-L67)
-- [Listeners/CartItemCreatedListener.php:13-87](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Listeners/CartItemCreatedListener.php#L13-L87)
-- [Listeners/InvoicePaidListener.php:14-133](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Listeners/InvoicePaidListener.php#L14-L133)
-- [Models/ResourceReservation.php:10-65](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Models/ResourceReservation.php#L10-L65)
-- [Policies/ResourceReservationPolicy.php:14-68](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Policies/ResourceReservationPolicy.php#L14-L68)
+- [DynamicPterodactyl.php:96-145](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DynamicPterodactyl.php#L96-L145)
+- [routes/api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/routes/api.php#L17-L40)
+- [Http/Controllers/Api/AvailabilityController.php:22-69](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/AvailabilityController.php#L22-L69)
+- [Services/ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L43-L141)
+- [Services/ResourceCalculationService.php:26-67](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L26-L67)
+- [Listeners/CartItemCreatedListener.php:13-87](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Listeners/CartItemCreatedListener.php#L13-L87)
+- [Listeners/InvoicePaidListener.php:14-133](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Listeners/InvoicePaidListener.php#L14-L133)
+- [Models/ResourceReservation.php:10-65](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Models/ResourceReservation.php#L10-L65)
+- [Policies/ResourceReservationPolicy.php:14-68](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Policies/ResourceReservationPolicy.php#L14-L68)
 
 **Section sources**
-- [DynamicPterodactyl.php:96-145](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/DynamicPterodactyl.php#L96-L145)
-- [routes/api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/routes/api.php#L17-L40)
+- [DynamicPterodactyl.php:96-145](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DynamicPterodactyl.php#L96-L145)
+- [routes/api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/routes/api.php#L17-L40)
 
 ## Performance Considerations
 - Real-time API calls: avoids cache staleness and overselling; uses connection timeouts and retries for resilience
@@ -462,10 +462,10 @@ Common issues and where to look:
 - Admin visibility: ensure policies allow admin bypass and routes are correctly gated
 
 **Section sources**
-- [Services/ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L43-L141)
-- [Services/ResourceCalculationService.php:410-498](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L410-L498)
-- [Listeners/InvoicePaidListener.php:58-133](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Listeners/InvoicePaidListener.php#L58-L133)
-- [Policies/ResourceReservationPolicy.php:14-68](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Policies/ResourceReservationPolicy.php#L14-L68)
+- [Services/ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L43-L141)
+- [Services/ResourceCalculationService.php:410-498](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L410-L498)
+- [Listeners/InvoicePaidListener.php:58-133](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Listeners/InvoicePaidListener.php#L58-L133)
+- [Policies/ResourceReservationPolicy.php:14-68](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Policies/ResourceReservationPolicy.php#L14-L68)
 
 ## Conclusion
 The Dynamic Pterodactyl extension integrates seamlessly with Paymenter’s built-in Pterodactyl integration through a companion extension pattern. Its event-driven architecture hooks into cart and invoice lifecycles to manage short-lived reservations backed by pessimistic database locking. The service-oriented design cleanly separates API concerns, business logic, and data models, while real-time API calls guarantee accurate availability. Strict reservation lifecycle states and admin-only exposure of node-level data further strengthen reliability and security.

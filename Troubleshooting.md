@@ -2,18 +2,18 @@
 
 <cite>
 **Referenced Files in This Document**
-- [DynamicPterodactyl.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/DynamicPterodactyl.php)
-- [api.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/routes/api.php)
-- [AvailabilityController.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/AvailabilityController.php)
-- [ReservationController.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/ReservationController.php)
-- [ResourceCalculationService.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php)
-- [NodeSelectionService.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/NodeSelectionService.php)
-- [ReservationService.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php)
-- [CartItemCreatedListener.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Listeners/CartItemCreatedListener.php)
-- [InvoicePaidListener.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Listeners/InvoicePaidListener.php)
-- [AlertService.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php)
-- [AuditsExtensionActions.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/Concerns/AuditsExtensionActions.php)
-- [2025_01_01_000001_create_ptero_resource_reservations_table.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/database/migrations/2025_01_01_000001_create_ptero_resource_reservations_table.php)
+- [DynamicPterodactyl.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DynamicPterodactyl.php)
+- [api.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/routes/api.php)
+- [AvailabilityController.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/AvailabilityController.php)
+- [ReservationController.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/ReservationController.php)
+- [ResourceCalculationService.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php)
+- [NodeSelectionService.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/NodeSelectionService.php)
+- [ReservationService.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php)
+- [CartItemCreatedListener.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Listeners/CartItemCreatedListener.php)
+- [InvoicePaidListener.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Listeners/InvoicePaidListener.php)
+- [AlertService.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php)
+- [AuditsExtensionActions.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/Concerns/AuditsExtensionActions.php)
+- [2025_01_01_000001_create_ptero_resource_reservations_table.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/database/migrations/2025_01_01_000001_create_ptero_resource_reservations_table.php)
 </cite>
 
 ## Table of Contents
@@ -55,17 +55,17 @@ Listeners --> ResSvc
 ```
 
 **Diagram sources**
-- [DynamicPterodactyl.php:96-127](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/DynamicPterodactyl.php#L96-L127)
-- [api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/routes/api.php#L17-L40)
-- [AvailabilityController.php:22-69](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/AvailabilityController.php#L22-L69)
-- [ReservationController.php:24-136](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/ReservationController.php#L24-L136)
-- [ResourceCalculationService.php:26-222](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L26-L222)
-- [NodeSelectionService.php:22-86](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/NodeSelectionService.php#L22-L86)
-- [ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L43-L141)
+- [DynamicPterodactyl.php:96-127](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DynamicPterodactyl.php#L96-L127)
+- [api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/routes/api.php#L17-L40)
+- [AvailabilityController.php:22-69](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/AvailabilityController.php#L22-L69)
+- [ReservationController.php:24-136](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/ReservationController.php#L24-L136)
+- [ResourceCalculationService.php:26-222](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L26-L222)
+- [NodeSelectionService.php:22-86](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/NodeSelectionService.php#L22-L86)
+- [ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L43-L141)
 
 **Section sources**
-- [DynamicPterodactyl.php:96-127](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/DynamicPterodactyl.php#L96-L127)
-- [api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/routes/api.php#L17-L40)
+- [DynamicPterodactyl.php:96-127](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DynamicPterodactyl.php#L96-L127)
+- [api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/routes/api.php#L17-L40)
 
 ## Core Components
 - AvailabilityController exposes per-location availability and node details, returning only aggregate capacity to customers.
@@ -76,12 +76,12 @@ Listeners --> ResSvc
 - AlertService periodically evaluates capacity thresholds and sends notifications via email or webhooks, logging delivery outcomes.
 
 **Section sources**
-- [AvailabilityController.php:22-69](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/AvailabilityController.php#L22-L69)
-- [ReservationController.php:24-136](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/ReservationController.php#L24-L136)
-- [ResourceCalculationService.php:26-222](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L26-L222)
-- [NodeSelectionService.php:22-86](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/NodeSelectionService.php#L22-L86)
-- [ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L43-L141)
-- [AlertService.php:33-75](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L33-L75)
+- [AvailabilityController.php:22-69](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/AvailabilityController.php#L22-L69)
+- [ReservationController.php:24-136](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/ReservationController.php#L24-L136)
+- [ResourceCalculationService.php:26-222](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L26-L222)
+- [NodeSelectionService.php:22-86](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/NodeSelectionService.php#L22-L86)
+- [ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L43-L141)
+- [AlertService.php:33-75](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L33-L75)
 
 ## Architecture Overview
 The system enforces real-time availability by querying Pterodactyl on each request without caching. Reservations protect capacity during checkout using database transactions with pessimistic locks and retries on deadlock. Alerts run on schedules to monitor utilization and notify administrators.
@@ -106,10 +106,10 @@ A-->>C : {success,data}
 ```
 
 **Diagram sources**
-- [api.php:17-22](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/routes/api.php#L17-L22)
-- [AvailabilityController.php:22-52](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/AvailabilityController.php#L22-L52)
-- [NodeSelectionService.php:81-86](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/NodeSelectionService.php#L81-L86)
-- [ResourceCalculationService.php:26-67](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L26-L67)
+- [api.php:17-22](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/routes/api.php#L17-L22)
+- [AvailabilityController.php:22-52](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/AvailabilityController.php#L22-L52)
+- [NodeSelectionService.php:81-86](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/NodeSelectionService.php#L81-L86)
+- [ResourceCalculationService.php:26-67](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L26-L67)
 
 ## Detailed Component Analysis
 
@@ -147,12 +147,12 @@ Err --> End
 ```
 
 **Diagram sources**
-- [ResourceCalculationService.php:158-195](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L158-L195)
+- [ResourceCalculationService.php:158-195](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L158-L195)
 
 **Section sources**
-- [ResourceCalculationService.php:158-195](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L158-L195)
-- [ResourceCalculationService.php:452-498](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L452-L498)
-- [api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/routes/api.php#L17-L40)
+- [ResourceCalculationService.php:158-195](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L158-L195)
+- [ResourceCalculationService.php:452-498](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L452-L498)
+- [api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/routes/api.php#L17-L40)
 
 ### Rate Limiting Responses (HTTP 429)
 Symptoms:
@@ -169,8 +169,8 @@ Resolution steps:
 - Monitor logs for repeated 429 occurrences and investigate upstream load.
 
 **Section sources**
-- [ResourceCalculationService.php:473-475](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L473-L475)
-- [api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/routes/api.php#L17-L40)
+- [ResourceCalculationService.php:473-475](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L473-L475)
+- [api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/routes/api.php#L17-L40)
 
 ### Reservation Conflicts and Idempotency
 Symptoms:
@@ -210,12 +210,12 @@ RS->>DB : COMMIT
 ```
 
 **Diagram sources**
-- [ReservationController.php:24-60](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/ReservationController.php#L24-L60)
-- [ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L43-L141)
+- [ReservationController.php:24-60](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/ReservationController.php#L24-L60)
+- [ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L43-L141)
 
 **Section sources**
-- [ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L43-L141)
-- [ReservationService.php:431-452](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L431-L452)
+- [ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L43-L141)
+- [ReservationService.php:431-452](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L431-L452)
 
 ### Database Locking and Deadlocks
 Symptoms:
@@ -232,9 +232,9 @@ Resolution steps:
 - Monitor database metrics for lock waits and adjust workload accordingly.
 
 **Section sources**
-- [ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L43-L141)
-- [ReservationService.php:444-452](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L444-L452)
-- [2025_01_01_000001_create_ptero_resource_reservations_table.php:55-61](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/database/migrations/2025_01_01_000001_create_ptero_resource_reservations_table.php#L55-L61)
+- [ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L43-L141)
+- [ReservationService.php:444-452](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L444-L452)
+- [2025_01_01_000001_create_ptero_resource_reservations_table.php:55-61](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/database/migrations/2025_01_01_000001_create_ptero_resource_reservations_table.php#L55-L61)
 
 ### Timeout Issues
 Symptoms:
@@ -251,7 +251,7 @@ Resolution steps:
 - Review logs for repeated connection exceptions and address infrastructure issues.
 
 **Section sources**
-- [ResourceCalculationService.php:452-498](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L452-L498)
+- [ResourceCalculationService.php:452-498](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L452-L498)
 
 ### Availability Discrepancies
 Symptoms:
@@ -267,8 +267,8 @@ Resolution steps:
 - Validate that nodes are not in maintenance mode and that pending reservations are accounted for.
 
 **Section sources**
-- [AvailabilityController.php:22-69](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/AvailabilityController.php#L22-L69)
-- [ResourceCalculationService.php:26-67](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L26-L67)
+- [AvailabilityController.php:22-69](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/AvailabilityController.php#L22-L69)
+- [ResourceCalculationService.php:26-67](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L26-L67)
 
 ### Reservation Expiration Behavior
 Symptoms:
@@ -285,9 +285,9 @@ Resolution steps:
 - Monitor scheduled jobs to ensure they run every minute.
 
 **Section sources**
-- [DynamicPterodactyl.php:116-121](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/DynamicPterodactyl.php#L116-L121)
-- [ReservationService.php:385-405](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L385-L405)
-- [ReservationController.php:102-136](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/ReservationController.php#L102-L136)
+- [DynamicPterodactyl.php:116-121](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DynamicPterodactyl.php#L116-L121)
+- [ReservationService.php:385-405](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L385-L405)
+- [ReservationController.php:102-136](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/ReservationController.php#L102-L136)
 
 ### Alert Configuration Problems
 Symptoms:
@@ -304,9 +304,9 @@ Resolution steps:
 - Inspect alert delivery logs for channel-specific errors.
 
 **Section sources**
-- [DynamicPterodactyl.php:123-126](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/DynamicPterodactyl.php#L123-L126)
-- [AlertService.php:33-75](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L33-L75)
-- [AlertService.php:128-248](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L128-L248)
+- [DynamicPterodactyl.php:123-126](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DynamicPterodactyl.php#L123-L126)
+- [AlertService.php:33-75](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L33-L75)
+- [AlertService.php:128-248](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L128-L248)
 
 ## Dependency Analysis
 The extension’s runtime depends on:
@@ -324,12 +324,12 @@ Core --> Schedule["Scheduler"]
 ```
 
 **Diagram sources**
-- [DynamicPterodactyl.php:96-127](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/DynamicPterodactyl.php#L96-L127)
-- [api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/routes/api.php#L17-L40)
+- [DynamicPterodactyl.php:96-127](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DynamicPterodactyl.php#L96-L127)
+- [api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/routes/api.php#L17-L40)
 
 **Section sources**
-- [DynamicPterodactyl.php:96-127](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/DynamicPterodactyl.php#L96-L127)
-- [api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/routes/api.php#L17-L40)
+- [DynamicPterodactyl.php:96-127](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DynamicPterodactyl.php#L96-L127)
+- [api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/routes/api.php#L17-L40)
 
 ## Performance Considerations
 - Avoid caching Pterodactyl responses; rely on real-time queries for accuracy.
@@ -352,9 +352,9 @@ Diagnostics:
 - Confirm route throttling is not rejecting requests prematurely.
 
 **Section sources**
-- [ResourceCalculationService.php:158-195](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L158-L195)
-- [ResourceCalculationService.php:452-498](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L452-L498)
-- [api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/routes/api.php#L17-L40)
+- [ResourceCalculationService.php:158-195](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L158-L195)
+- [ResourceCalculationService.php:452-498](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L452-L498)
+- [api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/routes/api.php#L17-L40)
 
 ### Authentication Failures
 Steps:
@@ -367,8 +367,8 @@ Diagnostics:
 - Check for malformed headers or incorrect base URL formatting.
 
 **Section sources**
-- [ResourceCalculationService.php:158-195](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L158-L195)
-- [ResourceCalculationService.php:452-498](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L452-L498)
+- [ResourceCalculationService.php:158-195](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L158-L195)
+- [ResourceCalculationService.php:452-498](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L452-L498)
 
 ### Rate Limiting Responses
 Steps:
@@ -381,8 +381,8 @@ Diagnostics:
 - Evaluate whether batched operations can reduce total requests.
 
 **Section sources**
-- [ResourceCalculationService.php:473-475](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L473-L475)
-- [api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/routes/api.php#L17-L40)
+- [ResourceCalculationService.php:473-475](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L473-L475)
+- [api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/routes/api.php#L17-L40)
 
 ### Reservation Conflicts
 Steps:
@@ -395,8 +395,8 @@ Diagnostics:
 - Confirm pending reservation locks are functioning under load.
 
 **Section sources**
-- [ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L43-L141)
-- [ReservationService.php:431-452](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L431-L452)
+- [ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L43-L141)
+- [ReservationService.php:431-452](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L431-L452)
 
 ### Database Locking Deadlocks
 Steps:
@@ -409,8 +409,8 @@ Diagnostics:
 - Audit long-running queries and external processes holding locks.
 
 **Section sources**
-- [ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L43-L141)
-- [ReservationService.php:444-452](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L444-L452)
+- [ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L43-L141)
+- [ReservationService.php:444-452](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L444-L452)
 
 ### Timeout Issues
 Steps:
@@ -423,7 +423,7 @@ Diagnostics:
 - Measure end-to-end request durations to pinpoint bottlenecks.
 
 **Section sources**
-- [ResourceCalculationService.php:452-498](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L452-L498)
+- [ResourceCalculationService.php:452-498](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L452-L498)
 
 ### Availability Discrepancies
 Steps:
@@ -436,8 +436,8 @@ Diagnostics:
 - Review logs for node selection decisions and scoring.
 
 **Section sources**
-- [AvailabilityController.php:22-69](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/AvailabilityController.php#L22-L69)
-- [NodeSelectionService.php:22-86](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/NodeSelectionService.php#L22-L86)
+- [AvailabilityController.php:22-69](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/AvailabilityController.php#L22-L69)
+- [NodeSelectionService.php:22-86](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/NodeSelectionService.php#L22-L86)
 
 ### Reservation Expiration Behavior
 Steps:
@@ -450,9 +450,9 @@ Diagnostics:
 - Review logs for cleanup runs and expired batch updates.
 
 **Section sources**
-- [DynamicPterodactyl.php:116-121](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/DynamicPterodactyl.php#L116-L121)
-- [ReservationService.php:385-405](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L385-L405)
-- [ReservationController.php:102-136](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/ReservationController.php#L102-L136)
+- [DynamicPterodactyl.php:116-121](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DynamicPterodactyl.php#L116-L121)
+- [ReservationService.php:385-405](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L385-L405)
+- [ReservationController.php:102-136](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/ReservationController.php#L102-L136)
 
 ### Alert Configuration Problems
 Steps:
@@ -465,9 +465,9 @@ Diagnostics:
 - Review logs for webhook and email delivery errors.
 
 **Section sources**
-- [DynamicPterodactyl.php:123-126](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/DynamicPterodactyl.php#L123-L126)
-- [AlertService.php:33-75](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L33-L75)
-- [AlertService.php:128-248](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L128-L248)
+- [DynamicPterodactyl.php:123-126](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DynamicPterodactyl.php#L123-L126)
+- [AlertService.php:33-75](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L33-L75)
+- [AlertService.php:128-248](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L128-L248)
 
 ### Log Analysis Techniques
 - Focus on logs from controllers, services, and listeners for error contexts.
@@ -475,10 +475,10 @@ Diagnostics:
 - Correlate timestamps across routes, services, and database operations.
 
 **Section sources**
-- [AvailabilityController.php:45-52](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/AvailabilityController.php#L45-L52)
-- [ReservationController.php:49-59](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/ReservationController.php#L49-L59)
-- [ResourceCalculationService.php:473-498](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L473-L498)
-- [AuditsExtensionActions.php:10-32](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/Concerns/AuditsExtensionActions.php#L10-L32)
+- [AvailabilityController.php:45-52](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/AvailabilityController.php#L45-L52)
+- [ReservationController.php:49-59](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/ReservationController.php#L49-L59)
+- [ResourceCalculationService.php:473-498](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L473-L498)
+- [AuditsExtensionActions.php:10-32](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/Concerns/AuditsExtensionActions.php#L10-L32)
 
 ### Performance Profiling Approaches
 - Profile HTTP calls to Pterodactyl to identify slow endpoints.
@@ -512,9 +512,9 @@ This guide consolidates diagnosis and resolution steps for common issues in the 
 - Inspect alert delivery logs to diagnose notification failures.
 
 **Section sources**
-- [ResourceCalculationService.php:158-195](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L158-L195)
-- [ReservationService.php:335-382](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L335-L382)
-- [AlertService.php:304-323](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L304-L323)
+- [ResourceCalculationService.php:158-195](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L158-L195)
+- [ReservationService.php:335-382](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L335-L382)
+- [AlertService.php:304-323](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L304-L323)
 
 ### FAQ
 - Why does availability differ between customer and admin views?
@@ -525,7 +525,7 @@ This guide consolidates diagnosis and resolution steps for common issues in the 
   - Check alert configuration activity, thresholds, admin recipients, and delivery logs for channel-specific errors.
 
 **Section sources**
-- [AvailabilityController.php:22-69](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/AvailabilityController.php#L22-L69)
-- [DynamicPterodactyl.php:116-126](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/DynamicPterodactyl.php#L116-L126)
-- [AlertService.php:33-75](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L33-L75)
-- [AlertService.php:128-248](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L128-L248)
+- [AvailabilityController.php:22-69](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/AvailabilityController.php#L22-L69)
+- [DynamicPterodactyl.php:116-126](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/DynamicPterodactyl.php#L116-L126)
+- [AlertService.php:33-75](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L33-L75)
+- [AlertService.php:128-248](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L128-L248)

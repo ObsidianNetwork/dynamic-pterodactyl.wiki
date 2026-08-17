@@ -2,18 +2,18 @@
 
 <cite>
 **Referenced Files in This Document**
-- [routes/api.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/routes/api.php)
-- [AvailabilityController.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/AvailabilityController.php)
-- [PricingController.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/PricingController.php)
-- [ReservationController.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/ReservationController.php)
-- [AdminCapacityController.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/Admin/AdminCapacityController.php)
-- [AdminReservationController.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/Admin/AdminReservationController.php)
-- [StoreReservationRequest.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Requests/StoreReservationRequest.php)
-- [EnsureUserIsAdmin.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Middleware/EnsureUserIsAdmin.php)
-- [ResourceReservationPolicy.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Policies/ResourceReservationPolicy.php)
-- [ReservationService.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php)
-- [ResourceCalculationService.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php)
-- [ResourceReservation.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Models/ResourceReservation.php)
+- [routes/api.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/routes/api.php)
+- [AvailabilityController.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/AvailabilityController.php)
+- [PricingController.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/PricingController.php)
+- [ReservationController.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/ReservationController.php)
+- [AdminCapacityController.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/Admin/AdminCapacityController.php)
+- [AdminReservationController.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/Admin/AdminReservationController.php)
+- [StoreReservationRequest.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Requests/StoreReservationRequest.php)
+- [EnsureUserIsAdmin.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Middleware/EnsureUserIsAdmin.php)
+- [ResourceReservationPolicy.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Policies/ResourceReservationPolicy.php)
+- [ReservationService.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php)
+- [ResourceCalculationService.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php)
+- [ResourceReservation.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Models/ResourceReservation.php)
 </cite>
 
 ## Table of Contents
@@ -56,10 +56,10 @@ F --> I["AvailabilityController<br/>GET /availability/{locationId}/nodes"]
 ```
 
 **Diagram sources**
-- [routes/api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/routes/api.php#L17-L40)
+- [routes/api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/routes/api.php#L17-L40)
 
 **Section sources**
-- [routes/api.php:1-41](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/routes/api.php#L1-L41)
+- [routes/api.php:1-41](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/routes/api.php#L1-L40)
 
 ## Core Components
 - AvailabilityController: Returns per-location availability aggregates and, when authenticated as admin, detailed node information.
@@ -69,11 +69,11 @@ F --> I["AvailabilityController<br/>GET /availability/{locationId}/nodes"]
 - AdminReservationController: Lists and cancels reservations with filtering and pagination.
 
 **Section sources**
-- [AvailabilityController.php:9-70](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/AvailabilityController.php#L9-L70)
-- [PricingController.php:12-158](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/PricingController.php#L12-L158)
-- [ReservationController.php:13-138](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/ReservationController.php#L13-L138)
-- [AdminCapacityController.php:8-63](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/Admin/AdminCapacityController.php#L8-L63)
-- [AdminReservationController.php:9-76](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/Admin/AdminReservationController.php#L9-L76)
+- [AvailabilityController.php:9-70](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/AvailabilityController.php#L9-L70)
+- [PricingController.php:12-158](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/PricingController.php#L12-L157)
+- [ReservationController.php:13-138](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/ReservationController.php#L13-L137)
+- [AdminCapacityController.php:8-63](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/Admin/AdminCapacityController.php#L8-L62)
+- [AdminReservationController.php:9-76](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/Admin/AdminReservationController.php#L9-L75)
 
 ## Architecture Overview
 The API integrates with Paymenter core models and services and with the Pterodactyl panel via HTTP. Services encapsulate business logic and data aggregation.
@@ -98,13 +98,13 @@ AvailCtrl-->>Client : {success,data : {location_id,max_memory,max_cpu,max_disk,n
 ```
 
 **Diagram sources**
-- [routes/api.php:17-22](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/routes/api.php#L17-L22)
-- [AvailabilityController.php:22-52](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/AvailabilityController.php#L22-L52)
-- [ResourceCalculationService.php:26-67](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L26-L67)
+- [routes/api.php:17-22](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/routes/api.php#L17-L22)
+- [AvailabilityController.php:22-52](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/AvailabilityController.php#L22-L52)
+- [ResourceCalculationService.php:26-67](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L26-L67)
 
 **Section sources**
-- [AvailabilityController.php:22-52](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/AvailabilityController.php#L22-L52)
-- [ResourceCalculationService.php:26-67](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L26-L67)
+- [AvailabilityController.php:22-52](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/AvailabilityController.php#L22-L52)
+- [ResourceCalculationService.php:26-67](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L26-L67)
 
 ## Detailed Component Analysis
 
@@ -115,9 +115,9 @@ AvailCtrl-->>Client : {success,data : {location_id,max_memory,max_cpu,max_disk,n
 - Resource-level authorization uses ResourceReservationPolicy to enforce ownership for view/cancel/extend actions.
 
 **Section sources**
-- [routes/api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/routes/api.php#L17-L40)
-- [EnsureUserIsAdmin.php:9-22](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Middleware/EnsureUserIsAdmin.php#L9-L22)
-- [ResourceReservationPolicy.php:9-69](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Policies/ResourceReservationPolicy.php#L9-L69)
+- [routes/api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/routes/api.php#L17-L40)
+- [EnsureUserIsAdmin.php:9-22](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Middleware/EnsureUserIsAdmin.php#L9-L22)
+- [ResourceReservationPolicy.php:9-69](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Policies/ResourceReservationPolicy.php#L9-L69)
 
 ### Rate Limiting
 - Availability and pricing: 30 requests per minute per client.
@@ -125,7 +125,7 @@ AvailCtrl-->>Client : {success,data : {location_id,max_memory,max_cpu,max_disk,n
 - Admin endpoints: 30 requests per minute per client.
 
 **Section sources**
-- [routes/api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/routes/api.php#L17-L40)
+- [routes/api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/routes/api.php#L17-L40)
 
 ### Endpoints
 
@@ -164,8 +164,8 @@ Notes:
 - Node-level detail (including names and per-node capacity) is restricted to admin.
 
 **Section sources**
-- [routes/api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/routes/api.php#L17-L40)
-- [AvailabilityController.php:22-69](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/AvailabilityController.php#L22-L69)
+- [routes/api.php:17-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/routes/api.php#L17-L40)
+- [AvailabilityController.php:22-69](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/AvailabilityController.php#L22-L69)
 
 #### Pricing
 - POST /api/dynamic-pterodactyl/pricing/calculate
@@ -203,9 +203,9 @@ Important:
 - This extension does not compute prices itself; it delegates to Paymenter core’s dynamic slider pricing.
 
 **Section sources**
-- [routes/api.php:17-22](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/routes/api.php#L17-L22)
-- [PricingController.php:24-158](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/PricingController.php#L24-L158)
-- [StoreReservationRequest.php:38-112](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Requests/StoreReservationRequest.php#L38-L112)
+- [routes/api.php:17-22](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/routes/api.php#L17-L22)
+- [PricingController.php:24-158](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/PricingController.php#L24-L157)
+- [StoreReservationRequest.php:38-112](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Requests/StoreReservationRequest.php#L38-L112)
 
 #### Reservations
 - POST /api/dynamic-pterodactyl/reservation
@@ -287,11 +287,11 @@ Notes:
 - Reservation lifecycle is strictly pending → confirmed | expired | cancelled.
 
 **Section sources**
-- [routes/api.php:24-30](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/routes/api.php#L24-L30)
-- [ReservationController.php:24-138](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/ReservationController.php#L24-L138)
-- [StoreReservationRequest.php:10-163](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Requests/StoreReservationRequest.php#L10-L163)
-- [ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L43-L141)
-- [ResourceReservationPolicy.php:25-58](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Policies/ResourceReservationPolicy.php#L25-L58)
+- [routes/api.php:24-30](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/routes/api.php#L24-L30)
+- [ReservationController.php:24-138](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/ReservationController.php#L24-L137)
+- [StoreReservationRequest.php:10-163](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Requests/StoreReservationRequest.php#L10-L162)
+- [ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L43-L141)
+- [ResourceReservationPolicy.php:25-58](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Policies/ResourceReservationPolicy.php#L25-L58)
 
 #### Admin Capacity
 - GET /api/dynamic-pterodactyl/admin/capacity
@@ -317,9 +317,9 @@ Notes:
 - Aggregates include per-node availability derived from Pterodactyl servers and pending reservations.
 
 **Section sources**
-- [routes/api.php:32-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/routes/api.php#L32-L40)
-- [AdminCapacityController.php:17-63](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/Admin/AdminCapacityController.php#L17-L63)
-- [ResourceCalculationService.php:69-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L69-L141)
+- [routes/api.php:32-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/routes/api.php#L32-L40)
+- [AdminCapacityController.php:17-63](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/Admin/AdminCapacityController.php#L17-L62)
+- [ResourceCalculationService.php:69-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L69-L141)
 
 #### Admin Reservations
 - GET /api/dynamic-pterodactyl/admin/reservations
@@ -352,9 +352,9 @@ Notes:
     - 409: reservation not in pending state or status changed concurrently
 
 **Section sources**
-- [routes/api.php:32-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/routes/api.php#L32-L40)
-- [AdminReservationController.php:18-76](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/Admin/AdminReservationController.php#L18-L76)
-- [ReservationService.php:208-241](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L208-L241)
+- [routes/api.php:32-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/routes/api.php#L32-L40)
+- [AdminReservationController.php:18-76](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/Admin/AdminReservationController.php#L18-L75)
+- [ReservationService.php:208-241](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L208-L241)
 
 ## Dependency Analysis
 The controllers depend on services for business logic and data aggregation. The following diagram shows key dependencies between controllers and services.
@@ -407,22 +407,22 @@ AdminReservationController --> ReservationService : "uses"
 ```
 
 **Diagram sources**
-- [AvailabilityController.php:9-20](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/AvailabilityController.php#L9-L20)
-- [PricingController.php:12-19](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/PricingController.php#L12-L19)
-- [ReservationController.php:13-22](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/ReservationController.php#L13-L22)
-- [AdminCapacityController.php:8-15](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/Admin/AdminCapacityController.php#L8-L15)
-- [AdminReservationController.php:9-16](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/Admin/AdminReservationController.php#L9-L16)
-- [ResourceCalculationService.php:10-21](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L10-L21)
-- [ReservationService.php:16-35](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L16-L35)
+- [AvailabilityController.php:9-20](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/AvailabilityController.php#L9-L20)
+- [PricingController.php:12-19](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/PricingController.php#L12-L19)
+- [ReservationController.php:13-22](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/ReservationController.php#L13-L22)
+- [AdminCapacityController.php:8-15](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/Admin/AdminCapacityController.php#L8-L15)
+- [AdminReservationController.php:9-16](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/Admin/AdminReservationController.php#L9-L16)
+- [ResourceCalculationService.php:10-21](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L10-L21)
+- [ReservationService.php:16-35](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L16-L35)
 
 **Section sources**
-- [AvailabilityController.php:9-20](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/AvailabilityController.php#L9-L20)
-- [PricingController.php:12-19](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/PricingController.php#L12-L19)
-- [ReservationController.php:13-22](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/ReservationController.php#L13-L22)
-- [AdminCapacityController.php:8-15](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/Admin/AdminCapacityController.php#L8-L15)
-- [AdminReservationController.php:9-16](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/Admin/AdminReservationController.php#L9-L16)
-- [ResourceCalculationService.php:10-21](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L10-L21)
-- [ReservationService.php:16-35](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L16-L35)
+- [AvailabilityController.php:9-20](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/AvailabilityController.php#L9-L20)
+- [PricingController.php:12-19](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/PricingController.php#L12-L19)
+- [ReservationController.php:13-22](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/ReservationController.php#L13-L22)
+- [AdminCapacityController.php:8-15](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/Admin/AdminCapacityController.php#L8-L15)
+- [AdminReservationController.php:9-16](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/Admin/AdminReservationController.php#L9-L16)
+- [ResourceCalculationService.php:10-21](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L10-L21)
+- [ReservationService.php:16-35](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L16-L35)
 
 ## Performance Considerations
 - Real-time Pterodactyl API calls are made without caching to ensure accurate availability.
@@ -446,11 +446,11 @@ Operational notes:
 - Reservation creation supports idempotency via Idempotency-Key header or request body field; duplicates return the existing active reservation.
 
 **Section sources**
-- [PricingController.php:104-121](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/PricingController.php#L104-L121)
-- [ReservationController.php:49-59](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/ReservationController.php#L49-L59)
-- [AdminReservationController.php:51-73](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/Admin/AdminReservationController.php#L51-L73)
-- [AdminCapacityController.php:53-60](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/Admin/AdminCapacityController.php#L53-L60)
-- [ResourceCalculationService.php:403-417](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L403-L417)
+- [PricingController.php:104-121](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/PricingController.php#L104-L121)
+- [ReservationController.php:49-59](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/ReservationController.php#L49-L59)
+- [AdminReservationController.php:51-73](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/Admin/AdminReservationController.php#L51-L73)
+- [AdminCapacityController.php:53-60](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/Admin/AdminCapacityController.php#L53-L60)
+- [ResourceCalculationService.php:403-417](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L403-L417)
 
 ## Conclusion
 The Dynamic Pterodactyl extension exposes a focused set of APIs for availability, pricing, and reservation management with clear separation between customer-facing and admin-only capabilities. Customer endpoints provide safe, aggregate data while protecting sensitive node-level details. Admin endpoints enable operational visibility and control over capacity and reservations. Robust rate limiting, authorization, and idempotency mechanisms help ensure reliability and security.

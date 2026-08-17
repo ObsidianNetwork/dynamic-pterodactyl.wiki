@@ -2,17 +2,17 @@
 
 <cite>
 **Referenced Files in This Document**
-- [AlertConfig.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Models/AlertConfig.php)
-- [2025_01_01_000004_create_ptero_alert_configs_table.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/database/migrations/2025_01_01_000004_create_ptero_alert_configs_table.php)
-- [AlertDeliveryLog.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Models/AlertDeliveryLog.php)
-- [2026_04_26_000001_create_ptero_alert_delivery_log_table.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/database/migrations/2026_04_26_000001_create_ptero_alert_delivery_log_table.php)
-- [AlertService.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php)
-- [CapacityAlertNotification.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Notifications/CapacityAlertNotification.php)
-- [ReservationShortfallNotification.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Notifications/ReservationShortfallNotification.php)
-- [AlertConfigObserver.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Models/Observers/AlertConfigObserver.php)
-- [AlertConfigResource.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Admin/Resources/AlertConfigResource.php)
-- [AlertDeliveryFailed.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Events/AlertDeliveryFailed.php)
-- [AlertScheduleTest.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/Feature/AlertScheduleTest.php)
+- [AlertConfig.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Models/AlertConfig.php)
+- [2025_01_01_000004_create_ptero_alert_configs_table.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/database/migrations/2025_01_01_000004_create_ptero_alert_configs_table.php)
+- [AlertDeliveryLog.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Models/AlertDeliveryLog.php)
+- [2026_04_26_000001_create_ptero_alert_delivery_log_table.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/database/migrations/2026_04_26_000001_create_ptero_alert_delivery_log_table.php)
+- [AlertService.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php)
+- [CapacityAlertNotification.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Notifications/CapacityAlertNotification.php)
+- [ReservationShortfallNotification.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Notifications/ReservationShortfallNotification.php)
+- [AlertConfigObserver.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Models/Observers/AlertConfigObserver.php)
+- [AlertConfigResource.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Admin/Resources/AlertConfigResource.php)
+- [AlertDeliveryFailed.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Events/AlertDeliveryFailed.php)
+- [AlertScheduleTest.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/Feature/AlertScheduleTest.php)
 </cite>
 
 ## Table of Contents
@@ -63,18 +63,18 @@ S --> E
 ```
 
 **Diagram sources**
-- [AlertService.php:33-75](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L33-L75)
-- [AlertConfig.php:8-56](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Models/AlertConfig.php#L8-L56)
-- [AlertConfigObserver.php:12-68](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Models/Observers/AlertConfigObserver.php#L12-L68)
-- [AlertConfigResource.php:41-167](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Admin/Resources/AlertConfigResource.php#L41-L167)
-- [CapacityAlertNotification.php:14-47](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Notifications/CapacityAlertNotification.php#L14-L47)
-- [ReservationShortfallNotification.php:10-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Notifications/ReservationShortfallNotification.php#L10-L40)
-- [AlertDeliveryFailed.php:9-16](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Events/AlertDeliveryFailed.php#L9-L16)
+- [AlertService.php:33-75](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L33-L75)
+- [AlertConfig.php:8-56](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Models/AlertConfig.php#L8-L56)
+- [AlertConfigObserver.php:12-68](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Models/Observers/AlertConfigObserver.php#L12-L68)
+- [AlertConfigResource.php:41-167](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Admin/Resources/AlertConfigResource.php#L41-L167)
+- [CapacityAlertNotification.php:14-47](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Notifications/CapacityAlertNotification.php#L14-L47)
+- [ReservationShortfallNotification.php:10-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Notifications/ReservationShortfallNotification.php#L10-L40)
+- [AlertDeliveryFailed.php:9-16](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Events/AlertDeliveryFailed.php#L9-L16)
 
 **Section sources**
-- [AlertConfig.php:8-56](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Models/AlertConfig.php#L8-L56)
-- [AlertService.php:33-75](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L33-L75)
-- [AlertConfigResource.php:41-167](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Admin/Resources/AlertConfigResource.php#L41-L167)
+- [AlertConfig.php:8-56](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Models/AlertConfig.php#L8-L56)
+- [AlertService.php:33-75](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L33-L75)
+- [AlertConfigResource.php:41-167](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Admin/Resources/AlertConfigResource.php#L41-L167)
 
 ## Core Components
 - Alert configuration model defines fields for scope, thresholds, notification toggles, recipients, webhook URL, cooldown, last notification timestamp, and active status.
@@ -84,11 +84,11 @@ S --> E
 - Admin resource provides form validation and UI for managing alert configurations.
 
 **Section sources**
-- [AlertConfig.php:12-34](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Models/AlertConfig.php#L12-L34)
-- [AlertDeliveryLog.php:12-31](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Models/AlertDeliveryLog.php#L12-L31)
-- [AlertService.php:33-248](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L33-L248)
-- [AlertConfigObserver.php:12-68](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Models/Observers/AlertConfigObserver.php#L12-L68)
-- [AlertConfigResource.php:41-167](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Admin/Resources/AlertConfigResource.php#L41-L167)
+- [AlertConfig.php:12-34](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Models/AlertConfig.php#L12-L34)
+- [AlertDeliveryLog.php:12-31](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Models/AlertDeliveryLog.php#L12-L31)
+- [AlertService.php:33-248](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L33-L248)
+- [AlertConfigObserver.php:12-68](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Models/Observers/AlertConfigObserver.php#L12-L68)
+- [AlertConfigResource.php:41-167](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Admin/Resources/AlertConfigResource.php#L41-L167)
 
 ## Architecture Overview
 The alerting system runs on a schedule that invokes the alert service to check all active alert configurations. For each configuration, it determines whether to evaluate global or location-specific metrics, computes utilization percentages, compares them against warning/critical thresholds, and if breached, attempts notification delivery through enabled channels. On success, it updates the last notification timestamp and persists delivery logs. Failures emit an event for further handling.
@@ -121,11 +121,11 @@ end
 ```
 
 **Diagram sources**
-- [AlertService.php:33-75](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L33-L75)
-- [AlertService.php:77-126](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L77-L126)
-- [AlertService.php:128-248](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L128-L248)
-- [2025_01_01_000004_create_ptero_alert_configs_table.php:11-42](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/database/migrations/2025_01_01_000004_create_ptero_alert_configs_table.php#L11-L42)
-- [2026_04_26_000001_create_ptero_alert_delivery_log_table.php:11-24](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/database/migrations/2026_04_26_000001_create_ptero_alert_delivery_log_table.php#L11-L24)
+- [AlertService.php:33-75](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L33-L75)
+- [AlertService.php:77-126](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L77-L126)
+- [AlertService.php:128-248](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L128-L248)
+- [2025_01_01_000004_create_ptero_alert_configs_table.php:11-42](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/database/migrations/2025_01_01_000004_create_ptero_alert_configs_table.php#L11-L42)
+- [2026_04_26_000001_create_ptero_alert_delivery_log_table.php:11-24](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/database/migrations/2026_04_26_000001_create_ptero_alert_delivery_log_table.php#L11-L24)
 
 ## Detailed Component Analysis
 
@@ -157,8 +157,8 @@ Typical usage patterns:
 - Channels: enable email and/or webhook; provide webhook_url when using webhooks.
 
 **Section sources**
-- [2025_01_01_000004_create_ptero_alert_configs_table.php:11-42](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/database/migrations/2025_01_01_000004_create_ptero_alert_configs_table.php#L11-L42)
-- [AlertConfig.php:12-34](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Models/AlertConfig.php#L12-L34)
+- [2025_01_01_000004_create_ptero_alert_configs_table.php:11-42](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/database/migrations/2025_01_01_000004_create_ptero_alert_configs_table.php#L11-L42)
+- [AlertConfig.php:12-34](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Models/AlertConfig.php#L12-L34)
 
 ### Schema: ptero_alert_delivery_log
 - Purpose: Records each alert delivery attempt with outcome and error context.
@@ -171,8 +171,8 @@ Typical usage patterns:
 - Relationship: belongs to AlertConfig.
 
 **Section sources**
-- [2026_04_26_000001_create_ptero_alert_delivery_log_table.php:11-24](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/database/migrations/2026_04_26_000001_create_ptero_alert_delivery_log_table.php#L11-L24)
-- [AlertDeliveryLog.php:12-31](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Models/AlertDeliveryLog.php#L12-L31)
+- [2026_04_26_000001_create_ptero_alert_delivery_log_table.php:11-24](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/database/migrations/2026_04_26_000001_create_ptero_alert_delivery_log_table.php#L11-L24)
+- [AlertDeliveryLog.php:12-31](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Models/AlertDeliveryLog.php#L12-L31)
 
 ### Trigger Conditions and Threshold Evaluation
 - Utilization calculation:
@@ -217,11 +217,11 @@ Skip --> End
 ```
 
 **Diagram sources**
-- [AlertService.php:44-75](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L44-L75)
-- [AlertService.php:77-126](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L77-L126)
+- [AlertService.php:44-75](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L44-L75)
+- [AlertService.php:77-126](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L77-L126)
 
 **Section sources**
-- [AlertService.php:44-126](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L44-L126)
+- [AlertService.php:44-126](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L44-L126)
 
 ### Notification Delivery and Channels
 - Email:
@@ -264,13 +264,13 @@ end
 ```
 
 **Diagram sources**
-- [AlertService.php:128-248](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L128-L248)
-- [CapacityAlertNotification.php:14-47](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Notifications/CapacityAlertNotification.php#L14-L47)
-- [AlertDeliveryFailed.php:9-16](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Events/AlertDeliveryFailed.php#L9-L16)
+- [AlertService.php:128-248](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L128-L248)
+- [CapacityAlertNotification.php:14-47](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Notifications/CapacityAlertNotification.php#L14-L47)
+- [AlertDeliveryFailed.php:9-16](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Events/AlertDeliveryFailed.php#L9-L16)
 
 **Section sources**
-- [AlertService.php:128-248](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L128-L248)
-- [CapacityAlertNotification.php:14-47](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Notifications/CapacityAlertNotification.php#L14-L47)
+- [AlertService.php:128-248](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L128-L248)
+- [CapacityAlertNotification.php:14-47](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Notifications/CapacityAlertNotification.php#L14-L47)
 
 ### Observer Pattern and Automatic Validation
 - Observer hooks into model lifecycle events (created, updated, deleted).
@@ -310,12 +310,12 @@ AlertConfigObserver --> AuditLogService : "logs changes"
 ```
 
 **Diagram sources**
-- [AlertConfig.php:8-56](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Models/AlertConfig.php#L8-L56)
-- [AlertConfigObserver.php:12-68](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Models/Observers/AlertConfigObserver.php#L12-L68)
+- [AlertConfig.php:8-56](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Models/AlertConfig.php#L8-L56)
+- [AlertConfigObserver.php:12-68](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Models/Observers/AlertConfigObserver.php#L12-L68)
 
 **Section sources**
-- [AlertConfigObserver.php:12-68](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Models/Observers/AlertConfigObserver.php#L12-L68)
-- [AlertConfig.php:8-56](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Models/AlertConfig.php#L8-L56)
+- [AlertConfigObserver.php:12-68](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Models/Observers/AlertConfigObserver.php#L12-L68)
+- [AlertConfig.php:8-56](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Models/AlertConfig.php#L8-L56)
 
 ### Admin Interface and Configuration Validation
 - Form fields enforce ranges and types:
@@ -333,7 +333,7 @@ AlertConfigObserver --> AuditLogService : "logs changes"
   - Test notification using current config
 
 **Section sources**
-- [AlertConfigResource.php:41-167](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Admin/Resources/AlertConfigResource.php#L41-L167)
+- [AlertConfigResource.php:41-167](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Admin/Resources/AlertConfigResource.php#L41-L167)
 
 ### Integration Points and Examples
 - Typical alert setups:
@@ -374,15 +374,15 @@ ResUI["AlertConfigResource"] --> Svc
 ```
 
 **Diagram sources**
-- [AlertService.php:23-28](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L23-L28)
-- [AlertService.php:128-248](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L128-L248)
-- [AlertConfigObserver.php:12-68](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Models/Observers/AlertConfigObserver.php#L12-L68)
-- [AlertConfigResource.php:27-31](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Admin/Resources/AlertConfigResource.php#L27-L31)
+- [AlertService.php:23-28](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L23-L28)
+- [AlertService.php:128-248](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L128-L248)
+- [AlertConfigObserver.php:12-68](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Models/Observers/AlertConfigObserver.php#L12-L68)
+- [AlertConfigResource.php:27-31](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Admin/Resources/AlertConfigResource.php#L27-L31)
 
 **Section sources**
-- [AlertService.php:23-28](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L23-L28)
-- [AlertConfigObserver.php:12-68](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Models/Observers/AlertConfigObserver.php#L12-L68)
-- [AlertConfigResource.php:27-31](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Admin/Resources/AlertConfigResource.php#L27-L31)
+- [AlertService.php:23-28](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L23-L28)
+- [AlertConfigObserver.php:12-68](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Models/Observers/AlertConfigObserver.php#L12-L68)
+- [AlertConfigResource.php:27-31](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Admin/Resources/AlertConfigResource.php#L27-L31)
 
 ## Performance Considerations
 - Cooldown mechanism prevents excessive notifications and reduces load on email/webhook channels.
@@ -409,10 +409,10 @@ Common issues and diagnostics:
   - Confirm capacity alert schedule is registered and running without overlap
 
 **Section sources**
-- [AlertService.php:143-180](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L143-L180)
-- [AlertService.php:182-216](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L182-L216)
-- [AlertService.php:250-276](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L250-L276)
-- [AlertScheduleTest.php:23-33](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/Feature/AlertScheduleTest.php#L23-L33)
+- [AlertService.php:143-180](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L143-L180)
+- [AlertService.php:182-216](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L182-L216)
+- [AlertService.php:250-276](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L250-L276)
+- [AlertScheduleTest.php:23-33](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/Feature/AlertScheduleTest.php#L23-L33)
 
 ## Conclusion
 The alert configurations table centralizes capacity monitoring rules, notification preferences, and channel settings with clear scoping and cooldown controls. The alert service evaluates thresholds, delivers notifications via email and webhooks, enforces cooldowns, and maintains detailed delivery logs. The observer pattern ensures secure and auditable changes to alert configurations. Together, these components provide a robust, extensible alerting framework suitable for production environments.
@@ -441,8 +441,8 @@ The alert configurations table centralizes capacity monitoring rules, notificati
   - is_active: boolean
 
 **Section sources**
-- [2025_01_01_000004_create_ptero_alert_configs_table.php:11-42](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/database/migrations/2025_01_01_000004_create_ptero_alert_configs_table.php#L11-L42)
-- [AlertConfig.php:12-34](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Models/AlertConfig.php#L12-L34)
+- [2025_01_01_000004_create_ptero_alert_configs_table.php:11-42](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/database/migrations/2025_01_01_000004_create_ptero_alert_configs_table.php#L11-L42)
+- [AlertConfig.php:12-34](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Models/AlertConfig.php#L12-L34)
 
 ### Example Configurations
 - Global alerting:

@@ -2,20 +2,20 @@
 
 <cite>
 **Referenced Files in This Document**
-- [phpunit.xml](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/phpunit.xml)
-- [tests/bootstrap.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/bootstrap.php)
-- [tests/TestCase.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/TestCase.php)
-- [tests/LaravelTestCase.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/LaravelTestCase.php)
-- [Services/ReservationService.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php)
-- [Services/ResourceCalculationService.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php)
-- [Services/AlertService.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php)
-- [Models/ResourceReservation.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Models/ResourceReservation.php)
-- [Models/AlertConfig.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Models/AlertConfig.php)
-- [tests/Unit/ReservationServiceTest.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/Unit/ReservationServiceTest.php)
-- [tests/Unit/ResourceCalculationServiceTest.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/Unit/ResourceCalculationServiceTest.php)
-- [tests/Unit/AlertServiceTest.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/Unit/AlertServiceTest.php)
-- [tests/Feature/ReservationApiTest.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/Feature/ReservationApiTest.php)
-- [tests/Feature/AvailabilityApiTest.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/Feature/AvailabilityApiTest.php)
+- [phpunit.xml](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/phpunit.xml)
+- [tests/bootstrap.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/bootstrap.php)
+- [tests/TestCase.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/TestCase.php)
+- [tests/LaravelTestCase.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/LaravelTestCase.php)
+- [Services/ReservationService.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php)
+- [Services/ResourceCalculationService.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php)
+- [Services/AlertService.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php)
+- [Models/ResourceReservation.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Models/ResourceReservation.php)
+- [Models/AlertConfig.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Models/AlertConfig.php)
+- [tests/Unit/ReservationServiceTest.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/Unit/ReservationServiceTest.php)
+- [tests/Unit/ResourceCalculationServiceTest.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/Unit/ResourceCalculationServiceTest.php)
+- [tests/Unit/AlertServiceTest.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/Unit/AlertServiceTest.php)
+- [tests/Feature/ReservationApiTest.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/Feature/ReservationApiTest.php)
+- [tests/Feature/AvailabilityApiTest.php](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/Feature/AvailabilityApiTest.php)
 </cite>
 
 ## Table of Contents
@@ -67,21 +67,21 @@ U --> AC
 ```
 
 **Diagram sources**
-- [phpunit.xml:1-43](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/phpunit.xml#L1-L43)
-- [tests/bootstrap.php:1-21](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/bootstrap.php#L1-L21)
-- [tests/TestCase.php:1-64](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/TestCase.php#L1-L64)
-- [tests/LaravelTestCase.php:1-183](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/LaravelTestCase.php#L1-L183)
-- [Services/ReservationService.php:1-454](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L1-L454)
-- [Services/ResourceCalculationService.php:1-545](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L1-L545)
-- [Services/AlertService.php:1-393](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L1-L393)
-- [Models/ResourceReservation.php:1-66](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Models/ResourceReservation.php#L1-L66)
-- [Models/AlertConfig.php:1-57](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Models/AlertConfig.php#L1-L57)
+- [phpunit.xml:1-43](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/phpunit.xml#L1-L43)
+- [tests/bootstrap.php:1-21](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/bootstrap.php#L1-L21)
+- [tests/TestCase.php:1-64](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/TestCase.php#L1-L63)
+- [tests/LaravelTestCase.php:1-183](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/LaravelTestCase.php#L1-L183)
+- [Services/ReservationService.php:1-454](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L1-L453)
+- [Services/ResourceCalculationService.php:1-545](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L1-L545)
+- [Services/AlertService.php:1-393](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L1-L392)
+- [Models/ResourceReservation.php:1-66](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Models/ResourceReservation.php#L1-L65)
+- [Models/AlertConfig.php:1-57](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Models/AlertConfig.php#L1-L56)
 
 **Section sources**
-- [phpunit.xml:1-43](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/phpunit.xml#L1-L43)
-- [tests/bootstrap.php:1-21](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/bootstrap.php#L1-L21)
-- [tests/TestCase.php:1-64](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/TestCase.php#L1-L64)
-- [tests/LaravelTestCase.php:1-183](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/LaravelTestCase.php#L1-L183)
+- [phpunit.xml:1-43](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/phpunit.xml#L1-L43)
+- [tests/bootstrap.php:1-21](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/bootstrap.php#L1-L21)
+- [tests/TestCase.php:1-64](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/TestCase.php#L1-L63)
+- [tests/LaravelTestCase.php:1-183](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/LaravelTestCase.php#L1-L183)
 
 ## Core Components
 Key components under test:
@@ -91,11 +91,11 @@ Key components under test:
 - Models: ResourceReservation and AlertConfig define data contracts and scopes used by services.
 
 **Section sources**
-- [Services/ReservationService.php:1-454](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L1-L454)
-- [Services/ResourceCalculationService.php:1-545](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L1-L545)
-- [Services/AlertService.php:1-393](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L1-L393)
-- [Models/ResourceReservation.php:1-66](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Models/ResourceReservation.php#L1-L66)
-- [Models/AlertConfig.php:1-57](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Models/AlertConfig.php#L1-L57)
+- [Services/ReservationService.php:1-454](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L1-L453)
+- [Services/ResourceCalculationService.php:1-545](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L1-L545)
+- [Services/AlertService.php:1-393](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L1-L392)
+- [Models/ResourceReservation.php:1-66](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Models/ResourceReservation.php#L1-L65)
+- [Models/AlertConfig.php:1-57](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Models/AlertConfig.php#L1-L56)
 
 ## Architecture Overview
 The testing architecture isolates external dependencies and enforces deterministic environments:
@@ -123,9 +123,9 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [phpunit.xml:28-41](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/phpunit.xml#L28-L41)
-- [tests/bootstrap.php:23-48](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/bootstrap.php#L23-L48)
-- [tests/LaravelTestCase.php:13-25](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/LaravelTestCase.php#L13-L25)
+- [phpunit.xml:28-41](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/phpunit.xml#L28-L41)
+- [tests/bootstrap.php:23-48](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/bootstrap.php#L23-L48)
+- [tests/LaravelTestCase.php:13-25](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/LaravelTestCase.php#L13-L25)
 
 ## Detailed Component Analysis
 
@@ -155,8 +155,8 @@ Present --> End(["Array result"])
 ```
 
 **Diagram sources**
-- [Services/ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L43-L141)
-- [Services/ReservationService.php:407-452](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L407-L452)
+- [Services/ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L43-L141)
+- [Services/ReservationService.php:407-452](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L407-L452)
 
 Key test patterns:
 - Mock DB facade chains for confirm/cancel/extend to assert status transitions and audit calls.
@@ -170,10 +170,10 @@ Example references:
 - CleanupExpired marking pending rows as expired and auditing batch count.
 
 **Section sources**
-- [tests/Unit/ReservationServiceTest.php:1-800](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/Unit/ReservationServiceTest.php#L1-L800)
-- [Services/ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L43-L141)
-- [Services/ReservationService.php:166-281](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L166-L281)
-- [Services/ReservationService.php:387-405](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L387-L405)
+- [tests/Unit/ReservationServiceTest.php:1-800](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/Unit/ReservationServiceTest.php#L1-L800)
+- [Services/ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L43-L141)
+- [Services/ReservationService.php:166-281](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L166-L281)
+- [Services/ReservationService.php:387-405](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L387-L405)
 
 ### Resource Calculation Service Tests
 Focus areas:
@@ -199,9 +199,9 @@ RCS-->>T : Availability with max_available and totals
 ```
 
 **Diagram sources**
-- [Services/ResourceCalculationService.php:26-67](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L26-L67)
-- [Services/ResourceCalculationService.php:226-245](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L226-L245)
-- [Services/ResourceCalculationService.php:500-522](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L500-L522)
+- [Services/ResourceCalculationService.php:26-67](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L26-L67)
+- [Services/ResourceCalculationService.php:226-245](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L226-L245)
+- [Services/ResourceCalculationService.php:500-522](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L500-L522)
 
 Key test patterns:
 - Http::preventStrayRequests() to ensure no stray network calls.
@@ -210,10 +210,10 @@ Key test patterns:
 - Validate sanitized error messages that do not leak internal hostnames.
 
 **Section sources**
-- [tests/Unit/ResourceCalculationServiceTest.php:1-469](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/Unit/ResourceCalculationServiceTest.php#L1-L469)
-- [Services/ResourceCalculationService.php:158-195](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L158-L195)
-- [Services/ResourceCalculationService.php:291-384](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L291-L384)
-- [Services/ResourceCalculationService.php:452-498](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L452-L498)
+- [tests/Unit/ResourceCalculationServiceTest.php:1-469](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/Unit/ResourceCalculationServiceTest.php#L1-L469)
+- [Services/ResourceCalculationService.php:158-195](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L158-L195)
+- [Services/ResourceCalculationService.php:291-384](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L291-L384)
+- [Services/ResourceCalculationService.php:452-498](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L452-L498)
 
 ### Alert Service Tests
 Focus areas:
@@ -240,9 +240,9 @@ NextCfg --> |done| AEnd(["Done"])
 ```
 
 **Diagram sources**
-- [Services/AlertService.php:33-75](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L33-L75)
-- [Services/AlertService.php:77-126](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L77-L126)
-- [Services/AlertService.php:128-248](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L128-L248)
+- [Services/AlertService.php:33-75](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L33-L75)
+- [Services/AlertService.php:77-126](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L77-L126)
+- [Services/AlertService.php:128-248](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L128-L248)
 
 Key test patterns:
 - Isolate Facade application using a minimal container to avoid side effects.
@@ -251,9 +251,9 @@ Key test patterns:
 - Assert AlertDeliveryFailed event dispatch when all channels fail.
 
 **Section sources**
-- [tests/Unit/AlertServiceTest.php:1-771](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/Unit/AlertServiceTest.php#L1-L771)
-- [Services/AlertService.php:33-248](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L33-L248)
-- [Models/AlertConfig.php:1-57](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Models/AlertConfig.php#L1-L57)
+- [tests/Unit/AlertServiceTest.php:1-771](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/Unit/AlertServiceTest.php#L1-L770)
+- [Services/AlertService.php:33-248](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L33-L248)
+- [Models/AlertConfig.php:1-57](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Models/AlertConfig.php#L1-L56)
 
 ### Feature Tests for API Endpoints
 Focus areas:
@@ -281,8 +281,8 @@ Ctrl-->>C : 200 OK {success : true, data}
 ```
 
 **Diagram sources**
-- [tests/Feature/ReservationApiTest.php:37-78](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/Feature/ReservationApiTest.php#L37-L78)
-- [Services/ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L43-L141)
+- [tests/Feature/ReservationApiTest.php:37-78](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/Feature/ReservationApiTest.php#L37-L78)
+- [Services/ReservationService.php:43-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L43-L141)
 
 Key test patterns:
 - Require routes/api.php before making requests.
@@ -291,8 +291,8 @@ Key test patterns:
 - Assert throttling behavior at both guest IP and user levels.
 
 **Section sources**
-- [tests/Feature/ReservationApiTest.php:1-491](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/Feature/ReservationApiTest.php#L1-L491)
-- [tests/Feature/AvailabilityApiTest.php:1-95](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/Feature/AvailabilityApiTest.php#L1-L95)
+- [tests/Feature/ReservationApiTest.php:1-491](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/Feature/ReservationApiTest.php#L1-L490)
+- [tests/Feature/AvailabilityApiTest.php:1-95](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/Feature/AvailabilityApiTest.php#L1-L95)
 
 ## Dependency Analysis
 Coupling and isolation:
@@ -312,14 +312,14 @@ ALS --> NOTIF["Notifications"]
 ```
 
 **Diagram sources**
-- [Services/ReservationService.php:20-35](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L20-L35)
-- [Services/ResourceCalculationService.php:12-21](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L12-L21)
-- [Services/AlertService.php:23-28](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L23-L28)
+- [Services/ReservationService.php:20-35](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L20-L35)
+- [Services/ResourceCalculationService.php:12-21](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L12-L21)
+- [Services/AlertService.php:23-28](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L23-L28)
 
 **Section sources**
-- [Services/ReservationService.php:20-35](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ReservationService.php#L20-L35)
-- [Services/ResourceCalculationService.php:12-21](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L12-L21)
-- [Services/AlertService.php:23-28](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/AlertService.php#L23-L28)
+- [Services/ReservationService.php:20-35](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ReservationService.php#L20-L35)
+- [Services/ResourceCalculationService.php:12-21](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ResourceCalculationService.php#L12-L21)
+- [Services/AlertService.php:23-28](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/AlertService.php#L23-L28)
 
 ## Performance Considerations
 - Keep tests fast by avoiding real network calls; always use Http::fake() for Pterodactyl endpoints.
@@ -343,10 +343,10 @@ Debugging tips:
 - Use assertDatabaseHas/assertDatabaseMissing to validate exact state changes in reservations and audit logs.
 
 **Section sources**
-- [tests/bootstrap.php:23-48](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/bootstrap.php#L23-L48)
-- [tests/Unit/ResourceCalculationServiceTest.php:18-33](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/Unit/ResourceCalculationServiceTest.php#L18-L33)
-- [tests/Unit/AlertServiceTest.php:26-62](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/Unit/AlertServiceTest.php#L26-L62)
-- [tests/Unit/ReservationServiceTest.php:29-46](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/Unit/ReservationServiceTest.php#L29-L46)
+- [tests/bootstrap.php:23-48](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/bootstrap.php#L23-L48)
+- [tests/Unit/ResourceCalculationServiceTest.php:18-33](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/Unit/ResourceCalculationServiceTest.php#L18-L33)
+- [tests/Unit/AlertServiceTest.php:26-62](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/Unit/AlertServiceTest.php#L26-L62)
+- [tests/Unit/ReservationServiceTest.php:29-46](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/Unit/ReservationServiceTest.php#L29-L46)
 
 ## Conclusion
 The test suite provides robust coverage across service logic, API endpoints, and alerting workflows. By enforcing strict isolation through array cache/session/queue, sync queue, and guarded database settings, tests remain deterministic and fast. Mocking and faking external dependencies ensures reliability while validating critical behaviors like idempotency, authorization, and error handling.
@@ -363,9 +363,9 @@ The test suite provides robust coverage across service logic, API endpoints, and
 - Run all tests: vendor/bin/phpunit
 
 **Section sources**
-- [phpunit.xml:13-20](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/phpunit.xml#L13-L20)
-- [phpunit.xml:28-41](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/phpunit.xml#L28-L41)
-- [tests/bootstrap.php:23-48](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/bootstrap.php#L23-L48)
+- [phpunit.xml:13-20](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/phpunit.xml#L13-L20)
+- [phpunit.xml:28-41](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/phpunit.xml#L28-L41)
+- [tests/bootstrap.php:23-48](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/bootstrap.php#L23-L48)
 
 ### Writing New Tests
 - Unit tests:
@@ -378,9 +378,9 @@ The test suite provides robust coverage across service logic, API endpoints, and
   - Assert response codes, JSON structure, and database state.
 
 **Section sources**
-- [tests/LaravelTestCase.php:13-25](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/LaravelTestCase.php#L13-L25)
-- [tests/Feature/ReservationApiTest.php:22-35](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/Feature/ReservationApiTest.php#L22-L35)
-- [tests/Unit/ReservationServiceTest.php:52-67](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/Unit/ReservationServiceTest.php#L52-L67)
+- [tests/LaravelTestCase.php:13-25](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/LaravelTestCase.php#L13-L25)
+- [tests/Feature/ReservationApiTest.php:22-35](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/Feature/ReservationApiTest.php#L22-L35)
+- [tests/Unit/ReservationServiceTest.php:52-67](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/Unit/ReservationServiceTest.php#L52-L67)
 
 ### Mocking External Dependencies
 - Pterodactyl API:
@@ -393,9 +393,9 @@ The test suite provides robust coverage across service logic, API endpoints, and
   - Use Notification::fake() and Event::fake() to assert deliveries and event dispatches.
 
 **Section sources**
-- [tests/Unit/ResourceCalculationServiceTest.php:35-51](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/Unit/ResourceCalculationServiceTest.php#L35-L51)
-- [tests/Unit/ResourceCalculationServiceTest.php:86-123](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/Unit/ResourceCalculationServiceTest.php#L86-L123)
-- [tests/Unit/AlertServiceTest.php:87-126](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/Unit/AlertServiceTest.php#L87-L126)
+- [tests/Unit/ResourceCalculationServiceTest.php:35-51](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/Unit/ResourceCalculationServiceTest.php#L35-L51)
+- [tests/Unit/ResourceCalculationServiceTest.php:86-123](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/Unit/ResourceCalculationServiceTest.php#L86-L123)
+- [tests/Unit/AlertServiceTest.php:87-126](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/Unit/AlertServiceTest.php#L87-L126)
 
 ### Test Database Setup and Fixtures
 - Database isolation:
@@ -406,9 +406,9 @@ The test suite provides robust coverage across service logic, API endpoints, and
   - Use factories where available; otherwise insert raw rows via DB facade.
 
 **Section sources**
-- [phpunit.xml:34-36](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/phpunit.xml#L34-L36)
-- [tests/bootstrap.php:23-48](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/bootstrap.php#L23-L48)
-- [tests/Feature/ReservationApiTest.php:402-446](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/Feature/ReservationApiTest.php#L402-L446)
+- [phpunit.xml:34-36](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/phpunit.xml#L34-L36)
+- [tests/bootstrap.php:23-48](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/bootstrap.php#L23-L48)
+- [tests/Feature/ReservationApiTest.php:402-446](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/Feature/ReservationApiTest.php#L402-L446)
 
 ### Assertion Patterns
 - Response assertions:
@@ -421,9 +421,9 @@ The test suite provides robust coverage across service logic, API endpoints, and
   - Http::assertSentCount(), Http::assertNotSent().
 
 **Section sources**
-- [tests/Feature/ReservationApiTest.php:37-78](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/Feature/ReservationApiTest.php#L37-L78)
-- [tests/Unit/AlertServiceTest.php:484-527](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/Unit/AlertServiceTest.php#L484-L527)
-- [tests/Unit/ResourceCalculationServiceTest.php:35-51](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/Unit/ResourceCalculationServiceTest.php#L35-L51)
+- [tests/Feature/ReservationApiTest.php:37-78](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/Feature/ReservationApiTest.php#L37-L78)
+- [tests/Unit/AlertServiceTest.php:484-527](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/Unit/AlertServiceTest.php#L484-L527)
+- [tests/Unit/ResourceCalculationServiceTest.php:35-51](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/Unit/ResourceCalculationServiceTest.php#L35-L51)
 
 ### Examples: Reservation Workflows, Availability Calculations, Alert Systems
 - Reservation workflow:
@@ -439,11 +439,11 @@ The test suite provides robust coverage across service logic, API endpoints, and
   - Send emails/webhooks; record delivery logs; emit failure events when all channels fail.
 
 **Section sources**
-- [tests/Feature/ReservationApiTest.php:37-78](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/Feature/ReservationApiTest.php#L37-L78)
-- [tests/Unit/ReservationServiceTest.php:509-550](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/Unit/ReservationServiceTest.php#L509-L550)
-- [tests/Unit/ResourceCalculationServiceTest.php:162-193](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/Unit/ResourceCalculationServiceTest.php#L162-L193)
-- [tests/Unit/ResourceCalculationServiceTest.php:195-252](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/Unit/ResourceCalculationServiceTest.php#L195-L252)
-- [tests/Unit/AlertServiceTest.php:484-527](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/Unit/AlertServiceTest.php#L484-L527)
+- [tests/Feature/ReservationApiTest.php:37-78](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/Feature/ReservationApiTest.php#L37-L78)
+- [tests/Unit/ReservationServiceTest.php:509-550](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/Unit/ReservationServiceTest.php#L509-L550)
+- [tests/Unit/ResourceCalculationServiceTest.php:162-193](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/Unit/ResourceCalculationServiceTest.php#L162-L193)
+- [tests/Unit/ResourceCalculationServiceTest.php:195-252](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/Unit/ResourceCalculationServiceTest.php#L195-L252)
+- [tests/Unit/AlertServiceTest.php:484-527](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/Unit/AlertServiceTest.php#L484-L527)
 
 ### Debugging Techniques
 - Enable verbose output: vendor/bin/phpunit --verbose
@@ -452,8 +452,8 @@ The test suite provides robust coverage across service logic, API endpoints, and
 - Isolate failing tests with --filter to reduce noise.
 
 **Section sources**
-- [phpunit.xml:5-12](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/phpunit.xml#L5-L12)
-- [tests/Unit/AlertServiceTest.php:26-62](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/tests/Unit/AlertServiceTest.php#L26-L62)
+- [phpunit.xml:5-12](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/phpunit.xml#L5-L12)
+- [tests/Unit/AlertServiceTest.php:26-62](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/tests/Unit/AlertServiceTest.php#L26-L62)
 
 ### Performance Profiling Approaches
 - Measure test execution time with --testdox or CI timing reports.
