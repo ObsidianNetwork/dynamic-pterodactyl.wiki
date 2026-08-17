@@ -10,7 +10,7 @@ provisioning authority.
 
 The reconciled implementation is documented in
 [[Architecture Overview|Architecture-Overview]]. It combines the preserved live
-resource-calculation work with the Paymenter 1.5.6 reservation, upgrade, and
+resource-calculation work with the Paymenter 1.5.7 reservation, upgrade, and
 lifecycle remediation.
 
 Key contracts:
