@@ -175,7 +175,7 @@ Notes:
 - [api.php:32-40](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/routes/api.php#L32-L40)
 - [AdminCapacityController.php:17-61](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Http/Controllers/Api/Admin/AdminCapacityController.php#L17-L61)
 - [ResourceCalculationService.php:69-141](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L69-L141)
-- [ResourceCalculationService.php:247-289](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L247-L289)
+- [ResourceCalculationService.php:227-257](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L227-L257)
 - [ResourceCalculationService.php:426-450](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/dynamic-slider/Services/ResourceCalculationService.php#L426-L450)
 
 ### Reservation Management: GET /api/dynamic-pterodactyl/admin/reservations
