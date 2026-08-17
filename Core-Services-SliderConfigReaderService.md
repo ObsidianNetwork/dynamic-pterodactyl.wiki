@@ -239,7 +239,7 @@ ConfigOptionSetupService --> ConfigOption : "creates/updates"
 **Section sources**
 - [ConfigOptionSetupService.php:117-171](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Services/ConfigOptionSetupService.php#L117-L171)
 - [07-PRICING-MODELS.md:31-53](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/07-PRICING-MODELS.md#L31-L53)
-- [07-PRICING-MODELS.md:290-330](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/07-PRICING-MODELS.md#L290-L329)
+- [07-PRICING-MODELS.md:290-329](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/07-PRICING-MODELS.md#L290-L329)
 
 ### Example Slider Configuration Structures
 Typical structures produced by the service for frontend consumption:
@@ -377,4 +377,4 @@ SliderConfigReaderService provides a clean, read-only interface to dynamic slide
 
 **Section sources**
 - [PricingController.php:24-145](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/Http/Controllers/Api/PricingController.php#L24-L145)
-- [07-PRICING-MODELS.md:290-330](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/07-PRICING-MODELS.md#L290-L329)
+- [07-PRICING-MODELS.md:290-329](https://github.com/ObsidianNetwork/dynamic-pterodactyl/blob/6b7f83bda6f7c3fe014d52428b31af1638daa6cc/07-PRICING-MODELS.md#L290-L329)

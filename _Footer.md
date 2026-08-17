@@ -1,1 +1,1 @@
-[DynamicPterodactyl](https://github.com/ObsidianNetwork/dynamic-pterodactyl) · Dynamic Resource Sliders for Paymenter × Pterodactyl · [Source Repository](https://github.com/ObsidianNetwork/dynamic-pterodactyl/tree/dynamic-slider)
+[DynamicPterodactyl](https://github.com/ObsidianNetwork/dynamic-pterodactyl) · Dynamic Resource Sliders for Paymenter × Pterodactyl · [Source Repository](https://github.com/ObsidianNetwork/dynamic-pterodactyl/tree/6b7f83bda6f7c3fe014d52428b31af1638daa6cc)
